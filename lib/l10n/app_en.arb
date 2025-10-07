@@ -1,0 +1,143 @@
+{
+  "@@locale": "en",
+  "appTitle": "Flutter Template",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home screen title"
+  },
+  "welcome": "Welcome!",
+  "@welcome": {
+    "description": "Welcome greeting"
+  },
+  "welcomeMessage": "This is your Flutter template app with standardized architecture and design patterns.",
+  "@welcomeMessage": {
+    "description": "Welcome message on home screen"
+  },
+  "dashboard": "Dashboard",
+  "@dashboard": {
+    "description": "Dashboard feature title"
+  },
+  "dashboardDescription": "View your main dashboard",
+  "@dashboardDescription": {
+    "description": "Dashboard feature description"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings feature title"
+  },
+  "settingsDescription": "Configure app preferences",
+  "@settingsDescription": {
+    "description": "Settings feature description"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile feature title"
+  },
+  "profileDescription": "Manage your profile",
+  "@profileDescription": {
+    "description": "Profile feature description"
+  },
+  "help": "Help",
+  "@help": {
+    "description": "Help feature title"
+  },
+  "helpDescription": "Get help and support",
+  "@helpDescription": {
+    "description": "Help feature description"
+  },
+  "login": "Login",
+  "@login": {
+    "description": "Login screen title"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  "signIn": "Sign In",
+  "@signIn": {
+    "description": "Sign in button text"
+  },
+  "signingIn": "Signing in...",
+  "@signingIn": {
+    "description": "Loading message during sign in"
+  },
+  "emailRequired": "Email is required",
+  "@emailRequired": {
+    "description": "Email validation error"
+  },
+  "emailInvalid": "Please enter a valid email",
+  "@emailInvalid": {
+    "description": "Email format validation error"
+  },
+  "passwordRequired": "Password is required",
+  "@passwordRequired": {
+    "description": "Password validation error"
+  },
+  "passwordTooShort": "Password must be at least 6 characters",
+  "@passwordTooShort": {
+    "description": "Password length validation error"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout menu item"
+  },
+  "logoutConfirmation": "Are you sure you want to logout?",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation message"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language selection label"
+  },
+  "french": "Français",
+  "@french": {
+    "description": "French language option"
+  },
+  "arabic": "العربية",
+  "@arabic": {
+    "description": "Arabic language option"
+  },
+  "english": "English",
+  "@english": {
+    "description": "English language option"
+  },
+  "selectLanguage": "Select Language",
+  "@selectLanguage": {
+    "description": "Language selection dialog title"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Confirm button text"
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "OK button text"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading message"
+  },
+  "error": "Error",
+  "@error": {
+    "description": "Generic error title"
+  },
+  "success": "Success",
+  "@success": {
+    "description": "Generic success title"
+  }
+}

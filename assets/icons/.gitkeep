@@ -1,0 +1,5 @@
+# This file ensures the icons directory is tracked by git
+# Add your icon assets here:
+# - app_icon.png
+# - notification_icon.png
+# - custom_icons/
